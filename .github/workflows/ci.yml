@@ -30,6 +30,7 @@ jobs:
         uses: actions/checkout@v7
         with:
           repository: toml-lang/toml-test
+          ref: 96fd088448ec0f4d9f061c730ed7854399c46faf
           path: examples/toml-test
           sparse-checkout: tests/
       - name: Parse test suite

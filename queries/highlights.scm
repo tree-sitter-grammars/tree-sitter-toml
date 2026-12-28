@@ -1,6 +1,5 @@
 ; Properties
 ;-----------
-
 (bare_key) @type
 
 (quoted_key) @string
@@ -14,7 +13,6 @@
 
 ; Literals
 ;---------
-
 (boolean) @boolean
 
 (comment) @comment
@@ -35,7 +33,6 @@
 
 ; Punctuation
 ;------------
-
 [
   "."
   ","

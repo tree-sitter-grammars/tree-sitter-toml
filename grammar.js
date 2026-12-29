@@ -120,7 +120,7 @@ export default grammar({
       ),
     escape_sequence: $ =>
       token.immediate(/\\([btnfr"\\]|u[0-9a-fA-F]{4}|U[0-9a-fA-F]{8})/),
-    _escape_line_ending: $ => token.immediate(seq(/\\/, newline)),
+    _escape_line_ending: $ => token.immediate(seq(/\\/, /[ \t]*/, newline)),
     _literal_string: $ =>
       seq(
         '\'',
